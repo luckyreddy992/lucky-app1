@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <!-- Custom Validated EditText (Email) -->
+    <lucky.app2.customviews.ValidatedEditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:hintText="@string/email_hint"
+        app:validationType="email"
+        app:normalBorderColor="@color/purple_500"
+        app:errorColor="@color/error_red"
+        app:cornerRadius="10dp" />
+
+    <!-- Custom Validated EditText (Phone) -->
+    <lucky.app2.customviews.ValidatedEditText
+        android:id="@+id/etPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        app:hintText="@string/phone_hint"
+        app:validationType="phone"
+        app:cornerRadius="10dp" />
+
+    <!-- Custom Stylized Button -->
+    <lucky.app2.customviews.StylizedButton
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        app:btnText="@string/submit"
+        app:btnColor="@color/purple_500"
+        app:btnTextColor="@color/white"
+        app:btnCornerRadius="12dp" />
+
+</LinearLayout>

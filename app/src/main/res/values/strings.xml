@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">app1</string>
+    <string name="submit">Submit</string>
+    <string name="email_hint">Enter your email</string>
+    <string name="phone_hint">Enter your phone number</string>
+    <string name="validation_passed">Validation Passed!</string>
+    <string name="error_invalid_email">Please enter a valid email address.</string>
+    <string name="error_invalid_phone">Please enter a valid phone number (at least 10 digits).</string>
+    <string name="error_invalid_both">Please enter a valid email address and phone number.</string>
+    <string name="result_title">Form Submitted</string>
+    <string name="result_email">Email: %1$s</string>
+    <string name="result_phone">Phone: %1$s</string>
+    <string name="back">Back</string>
+</resources>

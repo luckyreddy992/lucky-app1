@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Attributes for StylizedButton -->
+    <declare-styleable name="StylizedButton">
+        <attr name="btnColor" format="color" />
+        <attr name="btnTextColor" format="color" />
+        <attr name="btnCornerRadius" format="dimension" />
+        <attr name="btnText" format="string" />
+    </declare-styleable>
+
+    <!-- Attributes for ValidatedEditText -->
+    <declare-styleable name="ValidatedEditText">
+        <attr name="hintText" format="string" />
+        <attr name="validationType" format="enum">
+            <enum name="email" value="0" />
+            <enum name="phone" value="1" />
+            <enum name="password" value="2" />
+            <enum name="none" value="3" />
+        </attr>
+        <attr name="errorColor" format="color" />
+        <attr name="normalBorderColor" format="color" />
+        <attr name="cornerRadius" format="dimension" />
+    </declare-styleable>
+</resources>
